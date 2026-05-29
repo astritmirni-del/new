@@ -1,0 +1,3 @@
+INSERT INTO public.user_roles (user_id, role) VALUES ('922b0c39-935f-4cf6-9901-ea5993885731', 'admin') ON CONFLICT (user_id, role) DO NOTHING;
+INSERT INTO public.user_roles (user_id, role) VALUES ('922b0c39-935f-4cf6-9901-ea5993885731', 'moderator') ON CONFLICT (user_id, role) DO NOTHING;
+UPDATE public.profiles SET full_name='Durim Beqiri (Super Admin)' WHERE id='922b0c39-935f-4cf6-9901-ea5993885731';

@@ -1,0 +1,28 @@
+{
+  "name": "UPIO — Rezervo shërbime",
+  "short_name": "UPIO",
+  "description": "Rezervo berberë, sallone, restorante, hotele dhe 100+ shërbime lokale me UPIO.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "id": "/?source=pwa",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "background_color": "#fbfbf7",
+  "theme_color": "#fbfbf7",
+  "orientation": "portrait",
+  "lang": "sq",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Kërko", "short_name": "Kërko", "url": "/search", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Rezervimet", "short_name": "Rezervime", "url": "/bookings", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Inbox", "short_name": "Inbox", "url": "/inbox", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ],
+  "categories": ["lifestyle", "business", "productivity"]
+}
